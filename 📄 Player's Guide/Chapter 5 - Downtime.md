@@ -1,7 +1,7 @@
 Downtime is an important part of how your character spends their time in between adventures in Covalon. Your character can spend downtime to earn income, craft items, retrain their abilities, and perform other special activities to improve themselves and get ready for future adventures.
 
 ## Earning and Spending Downtime
-Time passes in Covalon at the same rate that time passes in real life. Player characters gain one day of downtime to spend for every real life day that passes, and can spend their downtime whenever they're not currently participating in an adventure by logging it in the appropriate channel. The exact time at which player characters gain a day of downtime to spend is at midnight server time every day.
+Time passes in Covalon at the same rate that time passes in real life. Players gain one day of downtime to spend for every real life day that passes, and can spend their downtime whenever they're not currently participating in an adventure by logging it in the appropriate channel. The exact time at which players gain a day of downtime to spend is at midnight server time every day.
 
 If you forget to log your downtime, you can log those days of missed downtime if they were missed **within the past week** - any days before that are lost.
 

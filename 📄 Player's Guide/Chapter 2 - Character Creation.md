@@ -2,7 +2,7 @@ This section details the rules for creating an appropriate character for Covalon
 
 Before you can participate in Covalon, you need to create a level 1 character. If you don't own the Pathfinder 2e source books or you're new to the game, you can find all rules and character options at the [Archives of Nethys](https://2e.aonprd.com/PlayersGuide.aspx) website.
 
-Each player may only have one active character until they reach max level (see Alternate Character rules), so create a character that you'll love to play!
+Each player may only have one active character until they reach max level (see [[Chapter 3 - Covalon Gameplay#Additional Character Slots]] rules), so create a character that you'll love to play!
 
 
 > [!faq|sibling] Questions About Builds and Rules?

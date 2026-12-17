@@ -9,7 +9,7 @@ Adventurers in Covalon are broken up into tiers based on their levels, which det
 > [!note] Maximum Level
 > The maximum level a character can obtain in Covalon is determined by the highest available tier. Once a character reaches 999 XP at the highest level in the highest tier, they can no longer gain XP.
 >
-> Alternate characters have a different max level than main characters, see the Alternate Character rules.
+> Alt characters have a different max level than main characters, see the [[#Additional Character Slots]] rules.
 
 #### Table 3-1: Character Tiers by Levels
 ![[Table 3-1 - Character Tiers by Levels]]
